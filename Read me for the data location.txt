@@ -1,0 +1,9 @@
+This code reproduces the main results of our Volumetric Scattering Microscopy (VSM) framework. Example data corresponding to Figure 1a in our paper are provided so that users can explore and test the reconstruction pipeline.
+
+📂 Example Data
+
+The dataset can be accessed at:
+
+🔗 https://doi.org/10.6084/m9.figshare.31378828
+
+If you have any questions regarding this code, please contact zgao326 at Gatech dot edu
